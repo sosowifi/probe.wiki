@@ -33,5 +33,5 @@
 ![统计指标](http://sosowifi.github.io/probe/images/wiki/statistics-index.png)
 
 ```
-图中指标环比这一期不上
+图中指标环功能比这一期暂不开发
 ```
