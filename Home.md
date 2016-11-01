@@ -31,3 +31,7 @@
 |客流转化指标|跳出率|所探测到的驻店时长小于等于2分钟的客流占全部入店客流的比例|
 
 ![统计指标](http://sosowifi.github.io/probe/images/wiki/statistics-index.png)
+
+```
+图中指标环比这一期不上
+```
